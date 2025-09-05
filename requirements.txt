@@ -3,3 +3,7 @@ langchain-community
 langchain_core
 langchain_groq
 dotenv
+fastapi
+uvicorn
+langserve
+sse_starlette
